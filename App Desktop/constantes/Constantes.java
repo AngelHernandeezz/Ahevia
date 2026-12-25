@@ -195,7 +195,7 @@ public final class Constantes {
 	public static final String LOGO = "Logo circular.png";
 
 	// ===== Imagen asociada a la pregunta (ahora integrada en el enunciado) =====
-	public static final String URL_BASE_IMAGENES = "https://raw.githubusercontent.com/AngelHernandeezz/public-app-tests-dgt/main/Imagenes/";
+	public static final String URL_BASE_IMAGENES = "https://raw.githubusercontent.com/AngelHernandeezz/Ahevia/main/Imagenes/";
 	public static final int ANCHO_DIALOGO_IMAGEN = 600;
 
 	// ===== Estilo del enunciado cuando tiene imagen asociada (clicable) =====
